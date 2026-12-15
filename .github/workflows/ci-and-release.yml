@@ -1,0 +1,49 @@
+name: CI & Windows .exe Build
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install dependencies
+        run: uv sync --extra dev
+      - name: Run pytest
+        run: uv run pytest -v
+
+  build-windows-exe:
+    needs: test
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build olx-ua-parser.exe
+        shell: pwsh
+        run: .\scripts\build_exe.ps1
+      - name: Smoke-test Windows .exe
+        shell: pwsh
+        run: |
+          .\dist\olx-ua-parser.exe --help
+          .\dist\olx-ua-parser.exe search --fixture olx_parser\fixtures\sample_offers.json --max-age 7d --sort account-age-desc --no-history
+      - name: Upload Windows .exe artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: olx-ua-parser-windows-x64
+          path: dist/olx-ua-parser.exe
+      - name: Attach .exe to GitHub Release on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/olx-ua-parser.exe

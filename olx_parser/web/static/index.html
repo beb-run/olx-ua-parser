@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OLX.ua Listing Parser — Account Age & Listing Threshold Explorer</title>
+  <meta name="description" content="Parse OLX.ua listings, filter by listing age thresholds with live sliders, and sort sellers by OLX account age." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d5c63'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='11' font-weight='700' fill='%23fff'%3EOLX%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">OLX</span>
+        <div>
+          <h1>OLX.ua Listing Parser</h1>
+          <p class="brand-subtitle">Filter by listing age · Sort by lister account age · Track seen ads in SQLite</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="run-picker-wrap">
+          <label for="recentRunsSelect" class="sr-only">Load a saved run</label>
+          <select id="recentRunsSelect" class="select-compact" title="Load a saved SQLite run">
+            <option value="">Recent saved runs…</option>
+          </select>
+        </div>
+        <button id="loadSampleBtn" type="button" class="btn btn-secondary">Load Sample Dataset</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Search & Fetch Panel -->
+    <section class="panel search-panel" aria-label="Search OLX.ua">
+      <div class="search-header">
+        <div class="mode-tabs" role="tablist" aria-label="Search input mode">
+          <button id="tabKeyword" type="button" role="tab" aria-selected="true" class="mode-tab active">
+            Keyword &amp; Filters
+          </button>
+          <button id="tabUrl" type="button" role="tab" aria-selected="false" class="mode-tab">
+            Paste OLX.ua URL
+          </button>
+        </div>
+        <button id="toggleAdvancedBtn" type="button" class="btn-link" aria-expanded="false">
+          Network, Proxy &amp; Fetch Settings
+        </button>
+      </div>
+
+      <form id="searchForm" class="search-form">
+        <!-- Keyword Mode Fields -->
+        <div id="keywordModeFields" class="form-grid">
+          <div class="field field-wide">
+            <label for="queryInput">Search Query</label>
+            <input id="queryInput" type="text" placeholder="e.g. iphone 15 pro, macbook air, велосипед" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="cityInput">City</label>
+            <input id="cityInput" type="text" placeholder="kyiv, lviv, odesa…" list="citySuggestions" />
+            <datalist id="citySuggestions">
+              <option value="kyiv">Київ</option>
+              <option value="lviv">Львів</option>
+              <option value="odesa">Одеса</option>
+              <option value="kharkiv">Харків</option>
+              <option value="dnipro">Дніпро</option>
+              <option value="zaporizhzhia">Запоріжжя</option>
+              <option value="vinnytsia">Вінниця</option>
+              <option value="poltava">Полтава</option>
+              <option value="ivano-frankivsk">Івано-Франківськ</option>
+              <option value="ternopil">Тернопіль</option>
+              <option value="chernivtsi">Чернівці</option>
+              <option value="uzhhorod">Ужгород</option>
+            </datalist>
+          </div>
+          <div class="field">
+            <label for="priceMinInput">Min Price</label>
+            <input id="priceMinInput" type="number" min="0" step="any" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="priceMaxInput">Max Price</label>
+            <input id="priceMaxInput" type="number" min="0" step="any" placeholder="Any" />
+          </div>
+          <div class="field">
+            <label for="excludeWordsInput">Exclude Words</label>
+            <input id="excludeWordsInput" type="text" placeholder="битий, на запчастини" />
+          </div>
+        </div>
+
+        <!-- URL Mode Fields -->
+        <div id="urlModeFields" class="form-grid hidden">
+          <div class="field field-full">
+            <label for="urlInput">OLX.ua Search or Category URL</label>
+            <input
+              id="urlInput"
+              type="url"
+              placeholder="https://www.olx.ua/uk/elektronika/telefony-i-aksesuary/kiev/?search%5Bfilter_float_price:to%5D=20000"
+            />
+          </div>
+        </div>
+
+        <!-- Collapsible Advanced Settings -->
+        <div id="advancedFields" class="advanced-grid hidden">
+          <div class="field">
+            <label for="proxyInput">Proxy URL (HTTP / SOCKS5)</label>
+            <input id="proxyInput" type="text" placeholder="socks5://user:pass@host:1080" />
+          </div>
+          <div class="field">
+            <label for="categoryIdInput">Category ID (optional)</label>
+            <input id="categoryIdInput" type="number" min="1" placeholder="e.g. 37" />
+          </div>
+          <div class="field">
+            <label for="olxSortSelect">OLX Fetch Order</label>
+            <select id="olxSortSelect">
+              <option value="created_at:desc" selected>Newest posted (recommended)</option>
+              <option value="relevance:desc">Relevance</option>
+              <option value="filter_float_price:asc">Price: low to high</option>
+              <option value="filter_float_price:desc">Price: high to low</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="maxPagesInput">Max Pages</label>
+            <input id="maxPagesInput" type="number" min="1" max="30" value="5" />
+          </div>
+          <div class="field">
+            <label for="maxItemsInput">Max Listings</label>
+            <input id="maxItemsInput" type="number" min="10" max="1000" value="200" />
+          </div>
+          <div class="field">
+            <label for="delayInput">Request Delay (s)</label>
+            <input id="delayInput" type="number" min="0" max="30" step="0.1" value="0.6" />
+          </div>
+        </div>
+
+        <div class="search-footer">
+          <div class="search-hint" id="sourceMeta">
+            Enter a query or OLX.ua URL to fetch live data, or click <strong>Load Sample Dataset</strong> to test offline.
+          </div>
+          <button id="fetchBtn" type="submit" class="btn btn-primary">
+            <span class="btn-label">Fetch Listings</span>
+          </button>
+        </div>
+      </form>
+
+      <div id="statusBanner" class="banner hidden" role="status"></div>
+    </section>
+
+    <!-- Live Interactive Sliders & Sorting Strip -->
+    <section class="panel controls-panel" aria-label="Live Listing Age Threshold and Account Age Sorting">
+      <div class="sliders-row">
+        <!-- Dual-Range Listing Age Threshold Slider -->
+        <div class="slider-card slider-card-wide">
+          <div class="slider-header">
+            <div>
+              <label class="slider-title" for="listingAgeMaxSlider">Listing Age Threshold</label>
+              <span class="slider-caption">Filter ads by how long they have been listed</span>
+            </div>
+            <div class="slider-header-right">
+              <div class="segmented" role="group" aria-label="Timestamp basis">
+                <button id="basisCreatedBtn" type="button" class="seg-btn active" data-basis="created">Posted</button>
+                <button id="basisRefreshedBtn" type="button" class="seg-btn" data-basis="refreshed">Refreshed</button>
+              </div>
+              <span id="listingAgeReadout" class="readout-pill">0m – Any</span>
+            </div>
+          </div>
+
+          <div class="dual-slider" id="listingAgeDualSlider">
+            <div class="slider-track"></div>
+            <div class="slider-fill" id="listingAgeFill"></div>
+            <input
+              id="listingAgeMinSlider"
+              type="range"
+              min="0"
+              max="14"
+              step="1"
+              value="0"
+              aria-label="Minimum listing age"
+            />
+            <input
+              id="listingAgeMaxSlider"
+              type="range"
+              min="0"
+              max="14"
+              step="1"
+              value="14"
+              aria-label="Maximum listing age"
+            />
+          </div>
+
+          <div class="slider-ticks" aria-hidden="true">
+            <span>0m</span>
+            <span>6h</span>
+            <span>24h</span>
+            <span>3d</span>
+            <span>7d</span>
+            <span>30d</span>
+            <span>Any</span>
+          </div>
+
+          <div class="preset-row" aria-label="Listing age quick presets">
+            <button type="button" class="preset-chip" data-min="0" data-max="1">≤ 1h</button>
+            <button type="button" class="preset-chip" data-min="0" data-max="3">≤ 6h</button>
+            <button type="button" class="preset-chip" data-min="0" data-max="5">≤ 24h</button>
+            <button type="button" class="preset-chip" data-min="0" data-max="7">≤ 3d</button>
+            <button type="button" class="preset-chip" data-min="0" data-max="9">≤ 7d</button>
+            <button type="button" class="preset-chip" data-min="9" data-max="14">≥ 7d (stale)</button>
+            <button type="button" class="preset-chip active" data-min="0" data-max="14">Any age</button>
+          </div>
+        </div>
+
+        <!-- Min Seller Account Age Slider -->
+        <div class="slider-card">
+          <div class="slider-header">
+            <div>
+              <label class="slider-title" for="minAccountAgeSlider">Min Seller Account Age</label>
+              <span class="slider-caption">Hide brand-new accounts</span>
+            </div>
+            <span id="accountAgeReadout" class="readout-pill">Any</span>
+          </div>
+
+          <div class="single-slider">
+            <div class="slider-track"></div>
+            <div class="slider-fill" id="accountAgeFill"></div>
+            <input
+              id="minAccountAgeSlider"
+              type="range"
+              min="0"
+              max="9"
+              step="1"
+              value="0"
+              aria-label="Minimum seller account age"
+            />
+          </div>
+
+          <div class="slider-ticks" aria-hidden="true">
+            <span>Any</span>
+            <span>30d</span>
+            <span>6m</span>
+            <span>2y</span>
+            <span>5y</span>
+            <span>8y</span>
+          </div>
+
+          <div class="account-sort-inline">
+            <label for="sortSelect" class="inline-label">Sort results by</label>
+            <select id="sortSelect" class="select-sort">
+              <option value="account_age_desc" selected>Lister Account Age: Oldest First</option>
+              <option value="account_age_asc">Lister Account Age: Newest First</option>
+              <option value="listing_age_asc">Listing Age: Newest First</option>
+              <option value="listing_age_desc">Listing Age: Oldest First</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marketplace Filter Chips & Live Search -->
+      <div class="toolbar-row">
+        <div class="chip-group" role="group" aria-label="Marketplace quick filters">
+          <button id="chipOnlyNew" type="button" class="toggle-chip" aria-pressed="false">Only New</button>
+          <button id="chipHidePromoted" type="button" class="toggle-chip" aria-pressed="false">Hide Promoted</button>
+          <button id="chipDeliveryOnly" type="button" class="toggle-chip" aria-pressed="false">OLX Delivery</button>
+          <select id="sellerTypeFilter" class="select-compact" aria-label="Seller type filter">
+            <option value="all">All sellers</option>
+            <option value="private">Private sellers only</option>
+            <option value="business">Business sellers only</option>
+          </select>
+          <select id="conditionFilter" class="select-compact" aria-label="Condition filter">
+            <option value="all">Any condition</option>
+            <option value="used">Used</option>
+            <option value="new">New</option>
+          </select>
+        </div>
+
+        <div class="toolbar-right">
+          <input id="quickFilterInput" type="search" class="quick-filter" placeholder="Filter title, city, seller…" aria-label="Quick text filter" />
+          <button id="exportCsvBtn" type="button" class="btn btn-secondary btn-sm" disabled>Export CSV</button>
+          <button id="exportJsonBtn" type="button" class="btn btn-secondary btn-sm" disabled>Export JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Summary Metrics -->
+    <section class="stats-strip" aria-label="Filtered result statistics">
+      <div class="stat-item">
+        <span class="stat-label">Matching Listings</span>
+        <span class="stat-value" id="statMatching">0 / 0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">New Since Last Run</span>
+        <span class="stat-value stat-accent" id="statNew">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Median Asking Price</span>
+        <span class="stat-value mono" id="statMedianPrice">—</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Avg Lister Account Age</span>
+        <span class="stat-value mono" id="statAvgAccountAge">—</span>
+      </div>
+    </section>
+
+    <!-- Results Table -->
+    <section class="panel table-panel" aria-label="Parsed OLX.ua listings">
+      <div id="emptyState" class="empty-state">
+        <h2>No listings loaded yet</h2>
+        <p>Run a search above or click <strong>Load Sample Dataset</strong> to explore interactive listing-age filtering and account-age sorting.</p>
+      </div>
+
+      <div id="tableWrap" class="table-wrap hidden">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th class="col-listing">Listing</th>
+              <th class="col-price sortable" data-sort="price">Price</th>
+              <th class="col-age sortable" data-sort="listing_age">Listing Age</th>
+              <th class="col-account sortable active-sort" data-sort="account_age">Lister Account Age</th>
+              <th class="col-seller">Seller</th>
+              <th class="col-location">Location</th>
+              <th class="col-flags">Signals</th>
+            </tr>
+          </thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

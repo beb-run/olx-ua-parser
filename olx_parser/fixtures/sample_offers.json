@@ -1,0 +1,495 @@
+{
+  "metadata": {
+    "fixture_generated_at": "2026-12-15T09:00:00+02:00",
+    "total_elements": 15
+  },
+  "data": [
+    {
+      "id": 910001001,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/iphone-15-pro-256gb-natural-titanium-ideal-ID910001001.html",
+      "title": "iPhone 15 Pro 256GB Natural Titanium, ідеальний стан, АКБ 94%",
+      "description": "<p>Продаю свій iPhone 15 Pro 256GB.<br/>Купувався новим, завжди в чохлі та склі. Повний комплект.</p>",
+      "created_time": "2026-12-15T08:35:00+02:00",
+      "last_refresh_time": "2026-12-15T08:35:00+02:00",
+      "valid_to_time": "2027-01-14T08:35:00+02:00",
+      "business": false,
+      "category": { "id": 37, "type": "electronics" },
+      "location": {
+        "city": { "id": 268, "name": "Київ" },
+        "district": { "id": 1, "name": "Печерський" },
+        "region": { "id": 25, "name": "Київська область" }
+      },
+      "map": { "lat": 50.4265, "lon": 30.5382, "radius": 2 },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 34500, "currency": "UAH", "label": "34 500 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 102445,
+        "name": "Олександр",
+        "created": "2015-04-12T10:20:00+03:00",
+        "last_seen": "2026-12-15T08:40:00+02:00",
+        "is_online": true,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001002,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/macbook-air-m2-16gb-512gb-lviv-ID910001002.html",
+      "title": "MacBook Air M2 16GB/512GB Midnight, 42 цикли батареї",
+      "description": "Офіційна клавіатура, без подряпин. Відправлю OLX Доставкою або зустріч у Львові.",
+      "created_time": "2026-12-15T06:45:00+02:00",
+      "last_refresh_time": "2026-12-15T06:45:00+02:00",
+      "valid_to_time": "2027-01-14T06:45:00+02:00",
+      "business": false,
+      "category": { "id": 38, "type": "electronics" },
+      "location": {
+        "city": { "id": 209, "name": "Львів" },
+        "district": { "id": 12, "name": "Галицький" },
+        "region": { "id": 14, "name": "Львівська область" }
+      },
+      "map": { "lat": 49.8397, "lon": 24.0297, "radius": 2 },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 41000, "currency": "UAH", "label": "41 000 грн.", "negotiable": false } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 204890,
+        "name": "Марія",
+        "created": "2018-09-03T14:15:00+03:00",
+        "last_seen": "2026-12-15T08:15:00+02:00",
+        "is_online": true,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001003,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/iphone-15-pro-max-256gb-terminovo-ID910001003.html",
+      "title": "iPhone 15 Pro Max 256GB ТЕРМІНОВО дешево!",
+      "description": "Новий телефон, тільки по передоплаті на карту, пишіть у месенджер.",
+      "created_time": "2026-12-15T08:10:00+02:00",
+      "last_refresh_time": "2026-12-15T08:10:00+02:00",
+      "valid_to_time": "2027-01-14T08:10:00+02:00",
+      "business": false,
+      "category": { "id": 37, "type": "electronics" },
+      "location": {
+        "city": { "id": 106, "name": "Одеса" },
+        "district": { "id": 3, "name": "Приморський" },
+        "region": { "id": 16, "name": "Одеська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 21500, "currency": "UAH", "label": "21 500 грн.", "negotiable": false } },
+        { "key": "state", "name": "Стан", "value": { "key": "new", "label": "Нове" } }
+      ],
+      "user": {
+        "id": 99988112,
+        "name": "Ігор",
+        "created": "2026-12-12T18:00:00+02:00",
+        "last_seen": "2026-12-15T08:50:00+02:00",
+        "is_online": true,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": true },
+      "delivery": { "rock": { "active": false } },
+      "contact": { "phone": false, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001004,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/sony-wh-1000xm5-novi-garantiya-ID910001004.html",
+      "title": "Навушники Sony WH-1000XM5 Black — Нові, гарантія 12 міс",
+      "description": "Магазин аудіотехніки AudioHub. Офіційна гарантія, самовивіз у Києві або OLX Доставка.",
+      "created_time": "2026-12-15T03:00:00+02:00",
+      "last_refresh_time": "2026-12-15T08:00:00+02:00",
+      "valid_to_time": "2027-01-14T03:00:00+02:00",
+      "business": true,
+      "category": { "id": 44, "type": "electronics" },
+      "location": {
+        "city": { "id": 268, "name": "Київ" },
+        "district": { "id": 5, "name": "Шевченківський" },
+        "region": { "id": 25, "name": "Київська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 12900, "currency": "UAH", "label": "12 900 грн.", "negotiable": false } },
+        { "key": "state", "name": "Стан", "value": { "key": "new", "label": "Нове" } }
+      ],
+      "user": {
+        "id": 310221,
+        "name": "AudioHub Store",
+        "company_name": "ТОВ АудіоХаб",
+        "created": "2019-11-20T09:00:00+02:00",
+        "last_seen": "2026-12-15T08:55:00+02:00",
+        "is_online": true,
+        "seller_type": "business"
+      },
+      "promotion": { "top_ad": true, "highlighted": true, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001005,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/ipad-pro-11-m2-128gb-wifi-ID910001005.html",
+      "title": "iPad Pro 11 M2 128GB Wi-Fi Space Gray + Apple Pencil 2",
+      "description": "Стан близький до нового, використовувався для нотаток. Можливий невеликий торг.",
+      "created_time": "2026-12-14T15:00:00+02:00",
+      "last_refresh_time": "2026-12-14T15:00:00+02:00",
+      "valid_to_time": "2027-01-13T15:00:00+02:00",
+      "business": false,
+      "category": { "id": 39, "type": "electronics" },
+      "location": {
+        "city": { "id": 175, "name": "Дніпро" },
+        "region": { "id": 5, "name": "Дніпропетровська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 28900, "currency": "UAH", "label": "28 900 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 77412,
+        "name": "Дмитро",
+        "created": "2014-06-18T11:30:00+03:00",
+        "last_seen": "2026-12-15T07:20:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001006,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/playstation-5-slim-1tb-2-geympady-ID910001006.html",
+      "title": "PlayStation 5 Slim 1TB Disc + 2 геймпади DualSense",
+      "description": "Консоль на гарантії ще 6 місяців, рідко грали. Перевірка на місці або доставка.",
+      "created_time": "2026-12-13T09:00:00+02:00",
+      "last_refresh_time": "2026-12-14T20:00:00+02:00",
+      "valid_to_time": "2027-01-12T09:00:00+02:00",
+      "business": false,
+      "category": { "id": 48, "type": "electronics" },
+      "location": {
+        "city": { "id": 290, "name": "Харків" },
+        "region": { "id": 22, "name": "Харківська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 19800, "currency": "UAH", "label": "19 800 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 512009,
+        "name": "Сергій",
+        "created": "2021-02-14T16:45:00+02:00",
+        "last_seen": "2026-12-14T22:10:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001007,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/nintendo-switch-oled-white-ID910001007.html",
+      "title": "Nintendo Switch OLED White + Zelda Tears of the Kingdom",
+      "description": "Купувалась у 2024 році, стан 10/10, захисне скло з першого дня.",
+      "created_time": "2026-12-10T11:00:00+02:00",
+      "last_refresh_time": "2026-12-10T11:00:00+02:00",
+      "valid_to_time": "2027-01-09T11:00:00+02:00",
+      "business": false,
+      "category": { "id": 48, "type": "electronics" },
+      "location": {
+        "city": { "id": 162, "name": "Вінниця" },
+        "region": { "id": 2, "name": "Вінницька область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 11400, "currency": "UAH", "label": "11 400 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 419822,
+        "name": "Анна",
+        "created": "2022-07-09T09:10:00+03:00",
+        "last_seen": "2026-12-14T19:00:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001008,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/thinkpad-x1-carbon-gen-9-i7-16gb-ID910001008.html",
+      "title": "Lenovo ThinkPad X1 Carbon Gen 9 (i7-1185G7 / 16GB / 512GB)",
+      "description": "Корпоративний ноутбук зі США. Мінімальні сліди використання, батарея тримає 7 годин.",
+      "created_time": "2026-11-28T10:00:00+02:00",
+      "last_refresh_time": "2026-12-15T07:30:00+02:00",
+      "valid_to_time": "2026-12-28T10:00:00+02:00",
+      "business": true,
+      "category": { "id": 38, "type": "electronics" },
+      "location": {
+        "city": { "id": 209, "name": "Львів" },
+        "region": { "id": 14, "name": "Львівська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 24500, "currency": "UAH", "label": "24 500 грн.", "negotiable": false } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 159001,
+        "name": "LaptopPro UA",
+        "company_name": "ФОП Коваленко",
+        "created": "2017-01-25T13:00:00+02:00",
+        "last_seen": "2026-12-15T08:45:00+02:00",
+        "is_online": true,
+        "seller_type": "business"
+      },
+      "promotion": { "top_ad": true, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001009,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/garmin-fenix-7-pro-solar-ID910001009.html",
+      "title": "Garmin Fenix 7 Pro Solar 47mm — повний комплект",
+      "description": "Носився півроку, скло без єдиної подряпини. Можливий торг реальному покупцю.",
+      "created_time": "2026-11-18T14:00:00+02:00",
+      "last_refresh_time": "2026-12-14T10:00:00+02:00",
+      "valid_to_time": "2026-12-18T14:00:00+02:00",
+      "business": false,
+      "category": { "id": 45, "type": "electronics" },
+      "location": {
+        "city": { "id": 268, "name": "Київ" },
+        "district": { "id": 2, "name": "Оболонський" },
+        "region": { "id": 25, "name": "Київська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 23000, "currency": "UAH", "label": "23 000 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 88321,
+        "name": "Віталій",
+        "created": "2016-05-04T08:00:00+03:00",
+        "last_seen": "2026-12-15T06:00:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001010,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/canon-eos-r6-body-ID910001010.html",
+      "title": "Фотоапарат Canon EOS R6 Body, пробіг 18 тис. кадрів",
+      "description": "Бережна експлуатація, дві оригінальні батареї LP-E6NH у комплекті. Давно лежить без діла.",
+      "created_time": "2026-10-30T12:00:00+02:00",
+      "last_refresh_time": "2026-11-29T12:00:00+02:00",
+      "valid_to_time": "2026-12-29T12:00:00+02:00",
+      "business": false,
+      "category": { "id": 41, "type": "electronics" },
+      "location": {
+        "city": { "id": 106, "name": "Одеса" },
+        "region": { "id": 16, "name": "Одеська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 52000, "currency": "UAH", "label": "52 000 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 44210,
+        "name": "Тарас",
+        "created": "2013-08-22T12:00:00+03:00",
+        "last_seen": "2026-12-12T17:30:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": false } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001011,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/airpods-pro-2-usb-c-original-ID910001011.html",
+      "title": "Apple AirPods Pro 2 (USB-C) MagSafe — нові запечатані",
+      "description": "Подарували, але вже маю такі ж. Чек є.",
+      "created_time": "2026-12-15T04:15:00+02:00",
+      "last_refresh_time": "2026-12-15T04:15:00+02:00",
+      "valid_to_time": "2027-01-14T04:15:00+02:00",
+      "business": false,
+      "category": { "id": 44, "type": "electronics" },
+      "location": {
+        "city": { "id": 239, "name": "Полтава" },
+        "region": { "id": 17, "name": "Полтавська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 8900, "currency": "UAH", "label": "8 900 грн.", "negotiable": false } },
+        { "key": "state", "name": "Стан", "value": { "key": "new", "label": "Нове" } }
+      ],
+      "user": {
+        "id": 8801234,
+        "name": "Наталія",
+        "created": "2025-11-01T10:00:00+02:00",
+        "last_seen": "2026-12-15T08:05:00+02:00",
+        "is_online": true,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001012,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/samsung-galaxy-s24-ultra-512gb-ID910001012.html",
+      "title": "Samsung Galaxy S24 Ultra 12/512GB Titanium Gray",
+      "description": "Європейська версія, eSIM працює, без вигорянь екрану.",
+      "created_time": "2026-12-14T09:00:00+02:00",
+      "last_refresh_time": "2026-12-14T09:00:00+02:00",
+      "valid_to_time": "2027-01-13T09:00:00+02:00",
+      "business": false,
+      "category": { "id": 37, "type": "electronics" },
+      "location": {
+        "city": { "id": 201, "name": "Івано-Франківськ" },
+        "region": { "id": 9, "name": "Івано-Франківська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 36200, "currency": "UAH", "label": "36 200 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 9231001,
+        "name": "Богдан",
+        "created": "2026-11-27T15:30:00+02:00",
+        "last_seen": "2026-12-15T07:50:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001013,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/dji-mini-4-pro-fly-more-combo-ID910001013.html",
+      "title": "Квадрокоптер DJI Mini 4 Pro Fly More Combo (RC 2)",
+      "description": "Наліт менше 3 годин, 3 акумулятори, сумка, додаткові пропелери.",
+      "created_time": "2026-12-06T16:00:00+02:00",
+      "last_refresh_time": "2026-12-06T16:00:00+02:00",
+      "valid_to_time": "2027-01-05T16:00:00+02:00",
+      "business": false,
+      "category": { "id": 41, "type": "electronics" },
+      "location": {
+        "city": { "id": 268, "name": "Київ" },
+        "district": { "id": 4, "name": "Дарницький" },
+        "region": { "id": 25, "name": "Київська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 39500, "currency": "UAH", "label": "39 500 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 7011223,
+        "name": "Роман",
+        "created": "2024-05-10T11:20:00+03:00",
+        "last_seen": "2026-12-14T21:00:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": false } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001014,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/monitor-dell-ultrasharp-u2723qe-4k-ID910001014.html",
+      "title": "Монітор Dell UltraSharp U2723QE 27\" 4K IPS Black USB-C Hub",
+      "description": "Без битих пікселів, ідеально для роботи з кодом і дизайном. Коробка збереглась.",
+      "created_time": "2026-12-11T19:00:00+02:00",
+      "last_refresh_time": "2026-12-11T19:00:00+02:00",
+      "valid_to_time": "2027-01-10T19:00:00+02:00",
+      "business": false,
+      "category": { "id": 40, "type": "electronics" },
+      "location": {
+        "city": { "id": 209, "name": "Львів" },
+        "region": { "id": 14, "name": "Львівська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 18200, "currency": "UAH", "label": "18 200 грн.", "negotiable": true } },
+        { "key": "state", "name": "Стан", "value": { "key": "used", "label": "Вживане" } }
+      ],
+      "user": {
+        "id": 650112,
+        "name": "Андрій",
+        "created": "2020-03-19T14:00:00+02:00",
+        "last_seen": "2026-12-15T08:00:00+02:00",
+        "is_online": false,
+        "seller_type": "private"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001015,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/ecoflow-river-2-pro-768wh-ID910001015.html",
+      "title": "Зарядна станція EcoFlow RIVER 2 Pro 768Wh (EU версія)",
+      "description": "Прихована дата реєстрації продавця (крайовий випадок для перевірки сортування).",
+      "created_time": "2026-12-15T01:00:00+02:00",
+      "last_refresh_time": "2026-12-15T01:00:00+02:00",
+      "valid_to_time": "2027-01-14T01:00:00+02:00",
+      "business": true,
+      "category": { "id": 51, "type": "electronics" },
+      "location": {
+        "city": { "id": 175, "name": "Дніпро" },
+        "region": { "id": 5, "name": "Дніпропетровська область" }
+      },
+      "params": [
+        { "key": "price", "name": "Ціна", "value": { "value": 24999, "currency": "UAH", "label": "24 999 грн.", "negotiable": false } },
+        { "key": "state", "name": "Стан", "value": { "key": "new", "label": "Нове" } }
+      ],
+      "user": {
+        "id": 777001,
+        "name": "EnergyStore UA",
+        "company_name": "EnergyStore",
+        "created": null,
+        "last_seen": "2026-12-15T08:30:00+02:00",
+        "is_online": true,
+        "seller_type": "business"
+      },
+      "promotion": { "top_ad": false, "highlighted": false, "urgent": false },
+      "delivery": { "rock": { "active": true } },
+      "contact": { "phone": true, "chat": true },
+      "photos": []
+    },
+    {
+      "id": 910001004,
+      "url": "https://www.olx.ua/d/uk/obyavlenie/sony-wh-1000xm5-novi-garantiya-ID910001004.html",
+      "title": "Навушники Sony WH-1000XM5 Black — Нові, гарантія 12 міс",
+      "description": "Duplicate promoted slot entry to verify automatic deduplication.",
+      "created_time": "2026-12-15T03:00:00+02:00",
+      "last_refresh_time": "2026-12-15T08:00:00+02:00",
+      "business": true,
+      "user": { "id": 310221, "name": "AudioHub Store", "created": "2019-11-20T09:00:00+02:00" },
+      "promotion": { "top_ad": true }
+    }
+  ]
+}

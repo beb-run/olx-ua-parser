@@ -1,0 +1,30 @@
+# Python & virtual environments
+.venv/
+.venv-build/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller build artifacts (built automatically via GitHub Actions / Releases)
+build/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+
+# Local SQLite databases, logs & exports
+data/
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.xlsx
+*.log
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
